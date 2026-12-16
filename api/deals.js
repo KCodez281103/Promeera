@@ -9,7 +9,7 @@ export default async function handler(req, res) {
   const results = await Promise.allSettled(
     FEEDS.map(async (url) => {
       const r = await fetch(url, {
-        headers: { "User-Agent": "PromeeraDeals/1.0 (+https://deals.promeera.com/about)" },
+        headers: { "User-Agent": "PromeeraDeals/1.0 (+https://www.promeera.com/about)" },
         signal: AbortSignal.timeout(8000),
       });
       if (!r.ok) throw new Error(`${url} ${r.status}`);
