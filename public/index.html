@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verocon Deals | Today's best UK deals and price drops</title>
+<meta name="description" content="Live UK deals and price drops from major retailers, with the price, the retailer and the saving shown up front.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="/">Verocon <span>Deals</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="/" aria-current="page">Deals</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Today's best UK deals, in one place</h1>
+    <p>We pull the latest deals and price drops from UK retailers every few minutes and show the price, the retailer and the saving up front, so you can compare quickly and buy from the shop you trust.</p>
+  </section>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search deals, e.g. LEGO, air fryer, Argos" aria-label="Search deals">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="shop" aria-label="Retailer"><option value="">All retailers</option></select>
+    <select id="sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="popular">Most popular</option>
+      <option value="discount">Biggest saving</option>
+      <option value="low">Price: low to high</option>
+    </select>
+  </div>
+  <p class="meta" id="meta">Loading deals…</p>
+  <section class="grid" id="grid" aria-live="polite">
+    <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+  </section>
+  <p class="notice">Prices and stock change quickly and are set by each retailer. Always check the final price on the retailer's site before you buy. Some links may earn us a commission at no extra cost to you. <a href="/about#how-we-earn">How we earn money</a>.</p>
+  <br>
+</main>
+<script src="/app.js" defer></script>
+<footer class="site"><div class="wrap">
+  <div><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/about#how-we-earn">How we earn money</a></div>
+  <div>© <span id="yr"></span> Verocon Deals · UK</div>
+</div></footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear()</script>
+</body>
+</html>
