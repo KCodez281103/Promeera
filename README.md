@@ -1,6 +1,6 @@
-# Verocon Deals
+# Promeera Deals
 
-UK deals and price comparison site for www.veroconai.com.
+UK deals and price comparison site for deals.promeera.com.
 
 - `public/` static pages (deals homepage, About, Contact, Privacy).
 - `api/deals.js` Vercel serverless function. Reads the public HotUKDeals RSS feeds, parses them (`lib/parse.js`)
@@ -16,5 +16,4 @@ UK deals and price comparison site for www.veroconai.com.
 ## Deploy on Vercel
 
 1. Vercel > Add New > Project > import this repo. Framework preset: **Other**. Leave build settings empty.
-2. In the old Verocon project: Settings > Domains > remove `veroconai.com` and `www.veroconai.com`.
-3. In this project: Settings > Domains > add `www.veroconai.com` (and `veroconai.com` redirecting to it).
+2. Settings > Domains > add `deals.promeera.com`, then add the CNAME record Vercel shows at the promeera.com DNS provider.
